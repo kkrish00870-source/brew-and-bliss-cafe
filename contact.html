@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Brew & Bliss Café | Book a Table in Surat</title>
+  <meta name="description" content="Get in touch with Brew & Bliss Café, Surat. Book a table, find our location on VIP Road Vesu, or send us a message.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+</head>
+<body>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Brew <span>&</span> Bliss</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html#booking" class="nav-cta">Book a Table</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <div class="nav-overlay" id="navOverlay"></div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+      <h1>Get in Touch</h1>
+      <p>We'd love to hear from you — visit, call, or drop us a message</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section-padding" id="booking">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info Card -->
+        <div class="contact-info-card reveal">
+          <h3>Visit Brew & Bliss</h3>
+          <p>Drop by for a coffee, or reserve your favourite table in advance.</p>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📍</div>
+            <div>
+              <h5>Our Location</h5>
+              <p>VIP Road, Near Raj Imperial,<br>Vesu, Surat, Gujarat 395007</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📞</div>
+            <div>
+              <h5>Phone</h5>
+              <p>+91 98765 43210<br>+91 87654 32109</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">✉️</div>
+            <div>
+              <h5>Email</h5>
+              <p>hello@brewandbliss.in</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">🕐</div>
+            <div>
+              <h5>Opening Hours</h5>
+              <p>Mon–Fri: 8 AM – 10 PM<br>Sat: 9 AM – 11 PM<br>Sun: 9 AM – 10 PM</p>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+            <a href="#" class="social-link" aria-label="Google Maps">🗺️</a>
+          </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="booking-form-wrapper reveal">
+          <h3>Book a Table</h3>
+          <p>Reserve your spot — we'll confirm via WhatsApp or call.</p>
+
+          <form id="bookingForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Preferred Date *</label>
+                <input type="date" id="date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time *</label>
+                <input type="time" id="time" name="time" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Number of Guests *</label>
+                <select id="guests" name="guests" required>
+                  <option value="">Select guests</option>
+                  <option value="1">1 Person</option>
+                  <option value="2">2 People</option>
+                  <option value="3">3 People</option>
+                  <option value="4">4 People</option>
+                  <option value="5">5 People</option>
+                  <option value="6">6 People</option>
+                  <option value="7-10">7–10 People</option>
+                  <option value="10+">10+ (Party)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="occasion">Occasion</label>
+                <select id="occasion" name="occasion">
+                  <option value="">Select occasion</option>
+                  <option value="casual">Casual Visit</option>
+                  <option value="date">Date Night</option>
+                  <option value="birthday">Birthday</option>
+                  <option value="anniversary">Anniversary</option>
+                  <option value="business">Business Meeting</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Special Requests</label>
+              <textarea id="message" name="message" placeholder="Any special requests? (e.g., window seat, cake arrangement, etc.)"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">Reserve My Table →</button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">🎉</div>
+            <h3>Table Reserved!</h3>
+            <p>Thank you! We'll confirm your booking via WhatsApp or call within 30 minutes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section section-padding">
+    <div class="container text-center">
+      <span class="section-subtitle reveal">Find Us</span>
+      <h2 class="section-title reveal">Our Location in Surat</h2>
+      <p class="section-desc reveal">We're located on VIP Road, Vesu — one of Surat's most vibrant neighbourhoods.</p>
+      <div class="map-container reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.2975!2d72.7835!3d21.1553!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04dec8b56fdf3%3A0x785c5e4590e0c004!2sVIP%20Rd%2C%20Vesu%2C%20Surat%2C%20Gujarat%20395007!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Brew & Bliss Café location on Google Maps"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo"><span class="logo-icon">☕</span><span class="logo-text">Brew <span>&</span> Bliss</span></div>
+          <p>Surat's favourite vegetarian café — where every cup tells a story and every bite brings bliss.</p>
+        </div>
+        <div><h4>Quick Links</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Visit Us</h4><ul class="footer-links"><li>📍 VIP Road, Vesu</li><li>Surat, Gujarat 395007</li><li style="margin-top:12px;">📞 +91 98765 43210</li><li>✉️ hello@brewandbliss.in</li></ul></div>
+        <div><h4>Opening Hours</h4><ul class="footer-hours"><li><span>Mon — Fri</span><span>8 AM — 10 PM</span></li><li><span>Saturday</span><span>9 AM — 11 PM</span></li><li><span>Sunday</span><span>9 AM — 10 PM</span></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Brew & Bliss Café, Surat. All rights reserved.</span><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms</a></div></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

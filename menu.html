@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Brew & Bliss Café | Vegetarian Café in Surat</title>
+  <meta name="description" content="Explore our 100% vegetarian menu — artisan coffees, fresh snacks, handmade desserts and more at Brew & Bliss Café, Surat.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Brew <span>&</span> Bliss</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html#booking" class="nav-cta">Book a Table</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-overlay" id="navOverlay"></div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Menu</div>
+      <h1>Our Menu</h1>
+      <p>100% vegetarian — crafted with love, served with warmth</p>
+    </div>
+  </section>
+
+  <!-- Menu Categories Showcase -->
+  <section class="section-padding">
+    <div class="container text-center">
+      <span class="section-subtitle reveal">Pure Vegetarian</span>
+      <h2 class="section-title reveal">What We Serve</h2>
+      <p class="section-desc reveal">Every item on our menu is lovingly prepared fresh, using only the finest vegetarian ingredients.</p>
+
+      <div class="menu-categories">
+        <div class="category-card reveal" onclick="filterMenu('coffee')">
+          <img src="images/coffee.png" alt="Coffee & Beverages" loading="lazy">
+          <div class="card-overlay">
+            <h3>☕ Coffee & Beverages</h3>
+            <p>15+ handcrafted drinks</p>
+          </div>
+        </div>
+        <div class="category-card reveal" onclick="filterMenu('snacks')">
+          <img src="images/snacks.png" alt="Snacks & Bites" loading="lazy">
+          <div class="card-overlay">
+            <h3>🥪 Snacks & Bites</h3>
+            <p>12+ savoury options</p>
+          </div>
+        </div>
+        <div class="category-card reveal" onclick="filterMenu('desserts')">
+          <img src="images/desserts.png" alt="Desserts & Bakes" loading="lazy">
+          <div class="card-overlay">
+            <h3>🍰 Desserts & Bakes</h3>
+            <p>10+ sweet treats</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Menu -->
+  <section class="section-padding" style="background: var(--bg-secondary);" id="full-menu">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle reveal">Full Menu</span>
+        <h2 class="section-title reveal">Choose Your Favourite</h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-filter="all" id="tab-all">All Items</button>
+        <button class="menu-tab" data-filter="coffee" id="tab-coffee">☕ Coffee & Beverages</button>
+        <button class="menu-tab" data-filter="snacks" id="tab-snacks">🥪 Snacks</button>
+        <button class="menu-tab" data-filter="desserts" id="tab-desserts">🍰 Desserts</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- ===== COFFEE & BEVERAGES ===== -->
+        <div class="menu-item reveal" data-category="coffee" id="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Classic Cappuccino</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Rich espresso topped with velvety steamed milk foam and a dusting of cocoa</p>
+            <div class="item-tags"><span class="item-tag">Bestseller</span><span class="item-tag">Hot</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>179</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Café Latte</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Smooth espresso blended with creamy steamed milk, finished with latte art</p>
+            <div class="item-tags"><span class="item-tag">Popular</span><span class="item-tag">Hot</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>189</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Hazelnut Mocha</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Espresso with premium chocolate, hazelnut syrup & whipped cream</p>
+            <div class="item-tags"><span class="item-tag">Specialty</span><span class="item-tag">Hot/Iced</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>229</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Cold Brew Coffee</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Slow-steeped for 18 hours, served over ice for a smooth, bold refresh</p>
+            <div class="item-tags"><span class="item-tag">Refreshing</span><span class="item-tag">Iced</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>199</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Masala Chai</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Authentic Indian chai brewed with cardamom, ginger, cinnamon & cloves</p>
+            <div class="item-tags"><span class="item-tag">Desi Favourite</span><span class="item-tag">Hot</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>89</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Matcha Latte</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Ceremonial-grade Japanese matcha whisked with creamy oat milk</p>
+            <div class="item-tags"><span class="item-tag">Healthy</span><span class="item-tag">Hot/Iced</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>219</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Iced Caramel Macchiato</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Layered espresso with vanilla syrup, chilled milk & caramel drizzle</p>
+            <div class="item-tags"><span class="item-tag">Bestseller</span><span class="item-tag">Iced</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>249</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Mango Smoothie</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Fresh Alphonso mango blended with yogurt & a hint of cardamom</p>
+            <div class="item-tags"><span class="item-tag">Seasonal</span><span class="item-tag">Chilled</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>189</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="coffee">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Fresh Lime Soda</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Zesty lime with sparkling soda — sweet, salty, or mixed</p>
+            <div class="item-tags"><span class="item-tag">Refreshing</span><span class="item-tag">Chilled</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>99</div>
+        </div>
+
+        <!-- ===== SNACKS & BITES ===== -->
+        <div class="menu-item reveal" data-category="snacks" id="snacks">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Paneer Tikka Sandwich</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Spiced paneer tikka with mint chutney, veggies in toasted sourdough</p>
+            <div class="item-tags"><span class="item-tag">Bestseller</span><span class="item-tag">Spicy</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>219</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="snacks">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Classic Veg Samosa (2pc)</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Crispy golden samosas stuffed with spiced potato & peas, served with chutneys</p>
+            <div class="item-tags"><span class="item-tag">Desi Classic</span><span class="item-tag">Crispy</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>79</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="snacks">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Cheese Corn Puff</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Flaky puff pastry filled with creamy cheese & sweet corn mix</p>
+            <div class="item-tags"><span class="item-tag">Popular</span><span class="item-tag">Cheesy</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>99</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="snacks">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Mushroom Bruschetta</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Toasted ciabatta topped with sautéed garlic mushrooms, herbs & parmesan</p>
+            <div class="item-tags"><span class="item-tag">Italian</span><span class="item-tag">Starter</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>179</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="snacks">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Loaded Nachos</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Tortilla chips loaded with cheese sauce, jalapeños, salsa & sour cream</p>
+            <div class="item-tags"><span class="item-tag">Shareable</span><span class="item-tag">Cheesy</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>249</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="snacks">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Veg Club Sandwich</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Triple-decker with grilled veggies, cheese, lettuce & house sauce</p>
+            <div class="item-tags"><span class="item-tag">Filling</span><span class="item-tag">Classic</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>199</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="snacks">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Peri Peri Fries</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Crispy golden fries tossed in fiery peri peri seasoning with dip</p>
+            <div class="item-tags"><span class="item-tag">Spicy</span><span class="item-tag">Sides</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>149</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="snacks">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Cheese Garlic Bread</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Warm baguette slathered with garlic butter & melted mozzarella</p>
+            <div class="item-tags"><span class="item-tag">Cheesy</span><span class="item-tag">Sides</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>139</div>
+        </div>
+
+        <!-- ===== DESSERTS & BAKES ===== -->
+        <div class="menu-item reveal" data-category="desserts" id="desserts">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Chocolate Truffle Cake</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Rich, moist dark chocolate layers with ganache frosting</p>
+            <div class="item-tags"><span class="item-tag">Bestseller</span><span class="item-tag">Rich</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>199</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="desserts">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Classic Brownie</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Fudgy, gooey chocolate brownie served warm with vanilla ice cream</p>
+            <div class="item-tags"><span class="item-tag">Warm</span><span class="item-tag">Comfort</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>169</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="desserts">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Blueberry Cheesecake</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Creamy New York-style cheesecake with fresh blueberry compote</p>
+            <div class="item-tags"><span class="item-tag">Premium</span><span class="item-tag">Chilled</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>249</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="desserts">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Tiramisu</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Italian classic — coffee-soaked ladyfingers layered with mascarpone cream</p>
+            <div class="item-tags"><span class="item-tag">Italian</span><span class="item-tag">Coffee-infused</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>269</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="desserts">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Almond Croissant</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Buttery, flaky croissant filled with almond cream and topped with sliced almonds</p>
+            <div class="item-tags"><span class="item-tag">Fresh Baked</span><span class="item-tag">Morning</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>159</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="desserts">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Gulab Jamun Cheesecake</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Our signature fusion — Indian gulab jamun meets creamy cheesecake</p>
+            <div class="item-tags"><span class="item-tag">Signature</span><span class="item-tag">Fusion</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>279</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="desserts">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Nutella Waffle</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Crispy Belgian waffle drizzled with Nutella, fresh fruits & whipped cream</p>
+            <div class="item-tags"><span class="item-tag">Popular</span><span class="item-tag">Sweet</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>229</div>
+        </div>
+
+        <div class="menu-item reveal" data-category="desserts">
+          <div class="menu-item-info">
+            <div class="menu-item-header">
+              <h4>Rasmalai Tres Leches</h4>
+              <span class="veg-badge">Veg</span>
+            </div>
+            <p class="item-desc">Sponge cake soaked in three milks with rasmalai flavours and pistachio</p>
+            <div class="item-tags"><span class="item-tag">Fusion</span><span class="item-tag">Must Try</span></div>
+          </div>
+          <div class="menu-item-price"><span class="rupee">₹</span>259</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section section-padding">
+    <div class="container">
+      <div class="cta-content">
+        <span class="section-subtitle">Hungry Yet?</span>
+        <h2>Visit Us & Taste the Bliss</h2>
+        <p>We're located in the heart of Surat. Walk in anytime or reserve your table for a guaranteed seat!</p>
+        <div class="hero-actions" style="justify-content: center;">
+          <a href="contact.html#booking" class="btn btn-primary">Book a Table →</a>
+          <a href="contact.html" class="btn btn-outline">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-icon">☕</span>
+            <span class="logo-text">Brew <span>&</span> Bliss</span>
+          </div>
+          <p>Surat's favourite vegetarian café — where every cup tells a story and every bite brings bliss.</p>
+          <div class="contact-social">
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit Us</h4>
+          <ul class="footer-links">
+            <li>📍 VIP Road, Vesu</li>
+            <li>Surat, Gujarat 395007</li>
+            <li style="margin-top: 12px;">📞 +91 98765 43210</li>
+            <li>✉️ hello@brewandbliss.in</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Mon — Fri</span><span>8 AM — 10 PM</span></li>
+            <li><span>Saturday</span><span>9 AM — 11 PM</span></li>
+            <li><span>Sunday</span><span>9 AM — 10 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Brew & Bliss Café, Surat. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
